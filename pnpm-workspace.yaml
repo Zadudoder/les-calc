@@ -16,3 +16,5 @@ onlyBuiltDependencies:
 # («Cannot find package "@nuxt/cli"»). hoisted — официально поддерживаемый режим pnpm:
 # node_modules плоский, без ссылок. Lockfile от этого не меняется.
 nodeLinker: hoisted
+allowBuilds:
+  esbuild: true
