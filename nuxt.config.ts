@@ -80,8 +80,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       siteUrl: SITE_URL,
-      // Ссылка на GitHub в футере скрыта, пока URL не задан (решение 0.5).
-      repoUrl: '',
+      // Ссылка на GitHub в футере (решение 0.5): публичный репозиторий.
+      repoUrl: 'https://github.com/Zadudoder/les-calc',
     },
   },
 
@@ -91,8 +91,11 @@ export default defineNuxtConfig({
     '/en/calc': { ssr: false },
   },
 
+  // Прод — статика на GitHub Pages: workflow собирает с `NITRO_PRESET=github-pages`
+  // (пресет сам добавляет 404.html и .nojekyll). Локально `pnpm build` без env —
+  // node-server для `pnpm preview`, `pnpm generate` — static по умолчанию.
+  // Жёсткий preset в конфиге ломал генерацию статики: получался пустой .output/public.
   nitro: {
-    preset: 'cloudflare_pages',
     prerender: {
       routes: ['/', '/rules', '/calc', '/en', '/en/rules', '/en/calc'],
     },
