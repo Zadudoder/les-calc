@@ -1,0 +1,15 @@
+# Git: все текстовые файлы в репозитории — LF (разработка на Windows, CI и Pages на Linux).
+# Без этого `core.autocrlf` на одной машине устроит diff на весь репозиторий.
+* text=auto eol=lf
+
+# Бинарники: Git не должен их нормализовать/схлопывать.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff2 binary
+*.mp4 binary
+
+# Lockfile — всегда LF, иначе шум в diff между ОС.
+pnpm-lock.yaml text eol=lf

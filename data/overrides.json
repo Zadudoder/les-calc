@@ -1,0 +1,1482 @@
+{
+  "characters": {
+    "10000002": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000003": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000006": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000014": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000015": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000016": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000020": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000021": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000022": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000023": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000024": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000025": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000026": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000027": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000029": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000030": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000031": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000032": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000033": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000034": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000035": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000036": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000037": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000038": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000039": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000041": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000042": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000043": {
+      "costType": "free_4",
+      "reviewed": true
+    },
+    "10000044": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000045": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000046": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000047": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000048": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000049": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000050": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000051": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000052": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000053": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000054": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000055": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000056": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000057": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000058": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000059": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000060": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000061": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000062": {
+      "costType": "free_5",
+      "reviewed": true
+    },
+    "10000063": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000064": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000065": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000066": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000067": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000068": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000069": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000070": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000071": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000072": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000073": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000074": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000075": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000076": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000077": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000078": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000079": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000080": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000081": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000082": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000083": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000084": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000085": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000086": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000087": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000088": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000089": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000090": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000091": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000092": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000093": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000094": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000095": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000096": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000097": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000098": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000099": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000100": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000101": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000102": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000103": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000104": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000105": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000106": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000107": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000108": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000109": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "10000110": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000111": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000112": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000113": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000114": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000115": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000116": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000117": {
+      "costType": "free_5",
+      "reviewed": true
+    },
+    "10000118": {
+      "costType": "free_5",
+      "reviewed": true
+    },
+    "10000119": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000120": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000121": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000122": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000123": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000124": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000125": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000126": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000127": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000128": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000129": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000130": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000131": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000132": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000133": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000136": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000137": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000140": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000143": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "10000148": {
+      "costType": "epic_4",
+      "reviewed": true
+    },
+    "10000150": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "traveler-female": {
+      "costType": "traveler",
+      "reviewed": true
+    },
+    "traveler-male": {
+      "costType": "traveler",
+      "reviewed": true
+    }
+  },
+  "weapons": {
+    "11301": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11302": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11303": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11304": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11305": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11306": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11401": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11402": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11403": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11404": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11405": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11406": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11407": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11408": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11409": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11410": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11412": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11413": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11414": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11415": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11416": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11417": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11418": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11422": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11424": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11425": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11426": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11427": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11428": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11430": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11431": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11432": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11433": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11434": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11435": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11436": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11437": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "11438": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "11501": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "11502": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "11503": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11504": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11505": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11509": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11510": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11511": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11512": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11513": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11514": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11515": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11516": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11517": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11518": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11519": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11520": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11521": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "11522": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12301": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12302": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12303": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12305": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12306": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12401": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12402": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12403": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12404": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12405": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12406": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12407": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12408": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12409": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12410": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12411": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12412": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12414": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12415": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12416": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12417": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12418": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12424": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12425": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12426": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12427": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12430": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12431": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12432": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12433": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12435": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "12436": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "12501": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "12502": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "12503": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12504": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12510": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12511": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12512": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12513": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12514": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12515": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "12516": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13301": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13302": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13303": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13401": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13402": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13403": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13404": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13405": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13406": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13407": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13408": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13409": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13414": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13415": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13416": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13417": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13419": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13424": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13425": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13426": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13427": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13430": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13431": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13432": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13433": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13434": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13435": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "13436": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "13501": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13502": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "13504": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13505": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "13507": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13509": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13511": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13512": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13513": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13514": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13515": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13516": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "13517": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14301": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14302": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14303": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14304": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14305": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14401": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14402": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14403": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14404": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14405": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14406": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14407": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14408": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14409": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14410": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14412": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14413": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14414": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14415": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14416": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14417": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14424": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14425": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14426": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14427": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14430": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14431": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14432": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14433": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14434": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14435": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14436": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "14437": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "14501": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "14502": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "14504": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14505": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14506": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14509": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14511": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14512": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14513": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14514": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14515": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14516": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14517": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14518": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14519": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14520": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14521": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14522": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14523": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14524": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "14525": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15301": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15302": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15303": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15304": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15305": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15401": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15402": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15403": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15404": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15405": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15406": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15407": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15408": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15409": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15410": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15411": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15412": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15413": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15414": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15415": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15416": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15417": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15418": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15419": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15424": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15425": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15426": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15427": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15430": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15431": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15432": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15433": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15434": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15435": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15436": {
+      "costType": "free_any",
+      "reviewed": true
+    },
+    "15437": {
+      "costType": "paid_4",
+      "reviewed": true
+    },
+    "15501": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "15502": {
+      "costType": "standard_5",
+      "reviewed": true
+    },
+    "15503": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15507": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15508": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15509": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15511": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15512": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15513": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15514": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15515": {
+      "costType": "event_5",
+      "reviewed": true
+    },
+    "15516": {
+      "costType": "event_5",
+      "reviewed": true
+    }
+  }
+}

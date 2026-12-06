@@ -1,0 +1,2144 @@
+[
+  {
+    "id": 1,
+    "gameId": "10000003",
+    "name": {
+      "ru": "Джинн",
+      "en": "Jean"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "sword",
+    "costType": "standard_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000003.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 2,
+    "gameId": "10000006",
+    "name": {
+      "ru": "Лиза",
+      "en": "Lisa"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000006.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 3,
+    "gameId": "10000014",
+    "name": {
+      "ru": "Барбара",
+      "en": "Barbara"
+    },
+    "rarity": 4,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000014.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 4,
+    "gameId": "10000015",
+    "name": {
+      "ru": "Кэйа",
+      "en": "Kaeya"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000015.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 5,
+    "gameId": "10000016",
+    "name": {
+      "ru": "Дилюк",
+      "en": "Diluc"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "claymore",
+    "costType": "standard_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000016.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 6,
+    "gameId": "10000020",
+    "name": {
+      "ru": "Рэйзор",
+      "en": "Razor"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "claymore",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000020.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 7,
+    "gameId": "10000021",
+    "name": {
+      "ru": "Эмбер",
+      "en": "Amber"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000021.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 8,
+    "gameId": "10000022",
+    "name": {
+      "ru": "Венти",
+      "en": "Venti"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000022.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 9,
+    "gameId": "10000023",
+    "name": {
+      "ru": "Сян Лин",
+      "en": "Xiangling"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "polearm",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000023.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 10,
+    "gameId": "10000024",
+    "name": {
+      "ru": "Бэй Доу",
+      "en": "Beidou"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "claymore",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000024.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 11,
+    "gameId": "10000025",
+    "name": {
+      "ru": "Син Цю",
+      "en": "Xingqiu"
+    },
+    "rarity": 4,
+    "element": "hydro",
+    "weaponType": "sword",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000025.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 12,
+    "gameId": "10000027",
+    "name": {
+      "ru": "Нин Гуан",
+      "en": "Ningguang"
+    },
+    "rarity": 4,
+    "element": "geo",
+    "weaponType": "catalyst",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000027.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 13,
+    "gameId": "10000029",
+    "name": {
+      "ru": "Кли",
+      "en": "Klee"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000029.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 14,
+    "gameId": "10000031",
+    "name": {
+      "ru": "Фишль",
+      "en": "Fischl"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "bow",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000031.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 15,
+    "gameId": "10000032",
+    "name": {
+      "ru": "Беннет",
+      "en": "Bennett"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "sword",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000032.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 16,
+    "gameId": "10000034",
+    "name": {
+      "ru": "Ноэлль",
+      "en": "Noelle"
+    },
+    "rarity": 4,
+    "element": "geo",
+    "weaponType": "claymore",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000034.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 17,
+    "gameId": "10000035",
+    "name": {
+      "ru": "Ци Ци",
+      "en": "Qiqi"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "sword",
+    "costType": "standard_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000035.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 18,
+    "gameId": "10000036",
+    "name": {
+      "ru": "Чун Юнь",
+      "en": "Chongyun"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000036.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 19,
+    "gameId": "10000041",
+    "name": {
+      "ru": "Мона",
+      "en": "Mona"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "standard_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000041.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 20,
+    "gameId": "10000042",
+    "name": {
+      "ru": "Кэ Цин",
+      "en": "Keqing"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "sword",
+    "costType": "standard_5",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000042.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 21,
+    "gameId": "10000043",
+    "name": {
+      "ru": "Сахароза",
+      "en": "Sucrose"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "free_4",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/10000043.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 22,
+    "gameId": "traveler-male",
+    "name": {
+      "ru": "Путешественник",
+      "en": "Traveler"
+    },
+    "rarity": 5,
+    "element": null,
+    "weaponType": "sword",
+    "costType": "traveler",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/traveler-male.webp",
+    "maxConstellation": 0,
+    "group": "traveler",
+    "source": "yatta"
+  },
+  {
+    "id": 23,
+    "gameId": "traveler-female",
+    "name": {
+      "ru": "Путешественница",
+      "en": "Traveler"
+    },
+    "rarity": 5,
+    "element": null,
+    "weaponType": "sword",
+    "costType": "traveler",
+    "releaseDate": "2020-09-27",
+    "icon": "/icons/characters/traveler-female.webp",
+    "maxConstellation": 0,
+    "group": "traveler",
+    "source": "yatta"
+  },
+  {
+    "id": 24,
+    "gameId": "10000033",
+    "name": {
+      "ru": "Тарталья",
+      "en": "Tartaglia"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2020-11-11",
+    "icon": "/icons/characters/10000033.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 25,
+    "gameId": "10000039",
+    "name": {
+      "ru": "Диона",
+      "en": "Diona"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2020-11-11",
+    "icon": "/icons/characters/10000039.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 26,
+    "gameId": "10000030",
+    "name": {
+      "ru": "Чжун Ли",
+      "en": "Zhongli"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2020-12-02",
+    "icon": "/icons/characters/10000030.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 27,
+    "gameId": "10000044",
+    "name": {
+      "ru": "Синь Янь",
+      "en": "Xinyan"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2020-12-02",
+    "icon": "/icons/characters/10000044.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 28,
+    "gameId": "10000038",
+    "name": {
+      "ru": "Альбедо",
+      "en": "Albedo"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2020-12-21",
+    "icon": "/icons/characters/10000038.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 29,
+    "gameId": "10000037",
+    "name": {
+      "ru": "Гань Юй",
+      "en": "Ganyu"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2021-01-12",
+    "icon": "/icons/characters/10000037.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 30,
+    "gameId": "10000026",
+    "name": {
+      "ru": "Сяо",
+      "en": "Xiao"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2021-02-01",
+    "icon": "/icons/characters/10000026.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 31,
+    "gameId": "10000046",
+    "name": {
+      "ru": "Ху Тао",
+      "en": "Hu Tao"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2021-03-02",
+    "icon": "/icons/characters/10000046.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 32,
+    "gameId": "10000045",
+    "name": {
+      "ru": "Розария",
+      "en": "Rosaria"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2021-04-06",
+    "icon": "/icons/characters/10000045.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 33,
+    "gameId": "10000048",
+    "name": {
+      "ru": "Янь Фэй",
+      "en": "Yanfei"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2021-04-26",
+    "icon": "/icons/characters/10000048.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 34,
+    "gameId": "10000051",
+    "name": {
+      "ru": "Эола",
+      "en": "Eula"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2021-05-18",
+    "icon": "/icons/characters/10000051.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 35,
+    "gameId": "10000047",
+    "name": {
+      "ru": "Кадзуха",
+      "en": "Kaedehara Kazuha"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2021-06-29",
+    "icon": "/icons/characters/10000047.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 36,
+    "gameId": "10000002",
+    "name": {
+      "ru": "Аяка",
+      "en": "Kamisato Ayaka"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2021-07-20",
+    "icon": "/icons/characters/10000002.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 37,
+    "gameId": "10000049",
+    "name": {
+      "ru": "Ёимия",
+      "en": "Yoimiya"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2021-08-10",
+    "icon": "/icons/characters/10000049.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 38,
+    "gameId": "10000053",
+    "name": {
+      "ru": "Саю",
+      "en": "Sayu"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2021-08-10",
+    "icon": "/icons/characters/10000053.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 39,
+    "gameId": "10000052",
+    "name": {
+      "ru": "Райдэн",
+      "en": "Raiden Shogun"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2021-08-31",
+    "icon": "/icons/characters/10000052.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 40,
+    "gameId": "10000056",
+    "name": {
+      "ru": "Сара",
+      "en": "Kujou Sara"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2021-08-31",
+    "icon": "/icons/characters/10000056.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 41,
+    "gameId": "10000062",
+    "name": {
+      "ru": "Элой",
+      "en": "Aloy"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "bow",
+    "costType": "free_5",
+    "releaseDate": "2021-08-31",
+    "icon": "/icons/characters/10000062.webp",
+    "maxConstellation": 0,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 42,
+    "gameId": "10000054",
+    "name": {
+      "ru": "Кокоми",
+      "en": "Sangonomiya Kokomi"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2021-09-21",
+    "icon": "/icons/characters/10000054.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 43,
+    "gameId": "10000050",
+    "name": {
+      "ru": "Тома",
+      "en": "Thoma"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2021-11-02",
+    "icon": "/icons/characters/10000050.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 44,
+    "gameId": "10000055",
+    "name": {
+      "ru": "Горо",
+      "en": "Gorou"
+    },
+    "rarity": 4,
+    "element": "geo",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2021-12-14",
+    "icon": "/icons/characters/10000055.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 45,
+    "gameId": "10000057",
+    "name": {
+      "ru": "Итто",
+      "en": "Arataki Itto"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2021-12-14",
+    "icon": "/icons/characters/10000057.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 46,
+    "gameId": "10000063",
+    "name": {
+      "ru": "Шэнь Хэ",
+      "en": "Shenhe"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2022-01-04",
+    "icon": "/icons/characters/10000063.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 47,
+    "gameId": "10000064",
+    "name": {
+      "ru": "Юнь Цзинь",
+      "en": "Yun Jin"
+    },
+    "rarity": 4,
+    "element": "geo",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2022-01-04",
+    "icon": "/icons/characters/10000064.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 48,
+    "gameId": "10000058",
+    "name": {
+      "ru": "Яэ Мико",
+      "en": "Yae Miko"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2022-02-15",
+    "icon": "/icons/characters/10000058.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 49,
+    "gameId": "10000066",
+    "name": {
+      "ru": "Аято",
+      "en": "Kamisato Ayato"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2022-03-29",
+    "icon": "/icons/characters/10000066.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 50,
+    "gameId": "10000060",
+    "name": {
+      "ru": "Е Лань",
+      "en": "Yelan"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2022-05-30",
+    "icon": "/icons/characters/10000060.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 51,
+    "gameId": "10000065",
+    "name": {
+      "ru": "Синобу",
+      "en": "Kuki Shinobu"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2022-06-21",
+    "icon": "/icons/characters/10000065.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 52,
+    "gameId": "10000059",
+    "name": {
+      "ru": "Хэйдзо",
+      "en": "Shikanoin Heizou"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2022-07-12",
+    "icon": "/icons/characters/10000059.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 53,
+    "gameId": "10000067",
+    "name": {
+      "ru": "Коллеи",
+      "en": "Collei"
+    },
+    "rarity": 4,
+    "element": "dendro",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2022-08-23",
+    "icon": "/icons/characters/10000067.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 54,
+    "gameId": "10000069",
+    "name": {
+      "ru": "Тигнари",
+      "en": "Tighnari"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "bow",
+    "costType": "standard_5",
+    "releaseDate": "2022-08-23",
+    "icon": "/icons/characters/10000069.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 55,
+    "gameId": "10000068",
+    "name": {
+      "ru": "Дори",
+      "en": "Dori"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2022-09-09",
+    "icon": "/icons/characters/10000068.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 56,
+    "gameId": "10000071",
+    "name": {
+      "ru": "Сайно",
+      "en": "Cyno"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2022-09-26",
+    "icon": "/icons/characters/10000071.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 57,
+    "gameId": "10000072",
+    "name": {
+      "ru": "Кандакия",
+      "en": "Candace"
+    },
+    "rarity": 4,
+    "element": "hydro",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2022-09-26",
+    "icon": "/icons/characters/10000072.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 58,
+    "gameId": "10000070",
+    "name": {
+      "ru": "Нилу",
+      "en": "Nilou"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2022-10-14",
+    "icon": "/icons/characters/10000070.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 59,
+    "gameId": "10000073",
+    "name": {
+      "ru": "Нахида",
+      "en": "Nahida"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2022-10-31",
+    "icon": "/icons/characters/10000073.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 60,
+    "gameId": "10000074",
+    "name": {
+      "ru": "Лайла",
+      "en": "Layla"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2022-11-18",
+    "icon": "/icons/characters/10000074.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 61,
+    "gameId": "10000075",
+    "name": {
+      "ru": "Странник",
+      "en": "Wanderer"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2022-12-05",
+    "icon": "/icons/characters/10000075.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 62,
+    "gameId": "10000076",
+    "name": {
+      "ru": "Фарузан",
+      "en": "Faruzan"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2022-12-05",
+    "icon": "/icons/characters/10000076.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 63,
+    "gameId": "10000077",
+    "name": {
+      "ru": "Яо Яо",
+      "en": "Yaoyao"
+    },
+    "rarity": 4,
+    "element": "dendro",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2023-01-16",
+    "icon": "/icons/characters/10000077.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 64,
+    "gameId": "10000078",
+    "name": {
+      "ru": "Аль-Хайтам",
+      "en": "Alhaitham"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2023-01-16",
+    "icon": "/icons/characters/10000078.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 65,
+    "gameId": "10000079",
+    "name": {
+      "ru": "Дэхья",
+      "en": "Dehya"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "claymore",
+    "costType": "standard_5",
+    "releaseDate": "2023-02-27",
+    "icon": "/icons/characters/10000079.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 66,
+    "gameId": "10000080",
+    "name": {
+      "ru": "Мика",
+      "en": "Mika"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2023-03-21",
+    "icon": "/icons/characters/10000080.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 67,
+    "gameId": "10000081",
+    "name": {
+      "ru": "Кавех",
+      "en": "Kaveh"
+    },
+    "rarity": 4,
+    "element": "dendro",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2023-05-02",
+    "icon": "/icons/characters/10000081.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 68,
+    "gameId": "10000082",
+    "name": {
+      "ru": "Бай Чжу",
+      "en": "Baizhu"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2023-05-02",
+    "icon": "/icons/characters/10000082.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 69,
+    "gameId": "10000061",
+    "name": {
+      "ru": "Кирара",
+      "en": "Kirara"
+    },
+    "rarity": 4,
+    "element": "dendro",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2023-05-22",
+    "icon": "/icons/characters/10000061.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 70,
+    "gameId": "10000083",
+    "name": {
+      "ru": "Линетт",
+      "en": "Lynette"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2023-08-14",
+    "icon": "/icons/characters/10000083.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 71,
+    "gameId": "10000084",
+    "name": {
+      "ru": "Лини",
+      "en": "Lyney"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2023-08-14",
+    "icon": "/icons/characters/10000084.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 72,
+    "gameId": "10000085",
+    "name": {
+      "ru": "Фремине",
+      "en": "Freminet"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2023-09-05",
+    "icon": "/icons/characters/10000085.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 73,
+    "gameId": "10000087",
+    "name": {
+      "ru": "Нёвиллет",
+      "en": "Neuvillette"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2023-09-25",
+    "icon": "/icons/characters/10000087.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 74,
+    "gameId": "10000086",
+    "name": {
+      "ru": "Ризли",
+      "en": "Wriothesley"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2023-10-17",
+    "icon": "/icons/characters/10000086.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 75,
+    "gameId": "10000088",
+    "name": {
+      "ru": "Шарлотта",
+      "en": "Charlotte"
+    },
+    "rarity": 4,
+    "element": "cryo",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2023-11-06",
+    "icon": "/icons/characters/10000088.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 76,
+    "gameId": "10000089",
+    "name": {
+      "ru": "Фурина",
+      "en": "Furina"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2023-11-06",
+    "icon": "/icons/characters/10000089.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 77,
+    "gameId": "10000091",
+    "name": {
+      "ru": "Навия",
+      "en": "Navia"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2023-12-18",
+    "icon": "/icons/characters/10000091.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 78,
+    "gameId": "10000090",
+    "name": {
+      "ru": "Шеврёз",
+      "en": "Chevreuse"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2024-01-09",
+    "icon": "/icons/characters/10000090.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 79,
+    "gameId": "10000092",
+    "name": {
+      "ru": "Ка Мин",
+      "en": "Gaming"
+    },
+    "rarity": 4,
+    "element": "pyro",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2024-01-29",
+    "icon": "/icons/characters/10000092.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 80,
+    "gameId": "10000093",
+    "name": {
+      "ru": "Сянь Юнь",
+      "en": "Xianyun"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2024-01-29",
+    "icon": "/icons/characters/10000093.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 81,
+    "gameId": "10000094",
+    "name": {
+      "ru": "Тиори",
+      "en": "Chiori"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2024-03-11",
+    "icon": "/icons/characters/10000094.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 82,
+    "gameId": "10000096",
+    "name": {
+      "ru": "Арлекино",
+      "en": "Arlecchino"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2024-04-22",
+    "icon": "/icons/characters/10000096.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 83,
+    "gameId": "10000097",
+    "name": {
+      "ru": "Сетос",
+      "en": "Sethos"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2024-06-03",
+    "icon": "/icons/characters/10000097.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 84,
+    "gameId": "10000098",
+    "name": {
+      "ru": "Клоринда",
+      "en": "Clorinde"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2024-06-03",
+    "icon": "/icons/characters/10000098.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 85,
+    "gameId": "10000095",
+    "name": {
+      "ru": "Сиджвин",
+      "en": "Sigewinne"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2024-06-26",
+    "icon": "/icons/characters/10000095.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 86,
+    "gameId": "10000099",
+    "name": {
+      "ru": "Эмилия",
+      "en": "Emilie"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2024-08-06",
+    "icon": "/icons/characters/10000099.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 87,
+    "gameId": "10000100",
+    "name": {
+      "ru": "Качина",
+      "en": "Kachina"
+    },
+    "rarity": 4,
+    "element": "geo",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2024-08-26",
+    "icon": "/icons/characters/10000100.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 88,
+    "gameId": "10000102",
+    "name": {
+      "ru": "Муалани",
+      "en": "Mualani"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2024-08-26",
+    "icon": "/icons/characters/10000102.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 89,
+    "gameId": "10000101",
+    "name": {
+      "ru": "Кинич",
+      "en": "Kinich"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2024-09-17",
+    "icon": "/icons/characters/10000101.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 90,
+    "gameId": "10000103",
+    "name": {
+      "ru": "Шилонен",
+      "en": "Xilonen"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2024-10-07",
+    "icon": "/icons/characters/10000103.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 91,
+    "gameId": "10000104",
+    "name": {
+      "ru": "Часка",
+      "en": "Chasca"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2024-11-18",
+    "icon": "/icons/characters/10000104.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 92,
+    "gameId": "10000105",
+    "name": {
+      "ru": "Оророн",
+      "en": "Ororon"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2024-11-18",
+    "icon": "/icons/characters/10000105.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 93,
+    "gameId": "10000106",
+    "name": {
+      "ru": "Мавуика",
+      "en": "Mavuika"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2024-12-30",
+    "icon": "/icons/characters/10000106.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 94,
+    "gameId": "10000107",
+    "name": {
+      "ru": "Ситлали",
+      "en": "Citlali"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2024-12-30",
+    "icon": "/icons/characters/10000107.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 95,
+    "gameId": "10000108",
+    "name": {
+      "ru": "Лань Янь",
+      "en": "Lan Yan"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2025-01-21",
+    "icon": "/icons/characters/10000108.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 96,
+    "gameId": "10000109",
+    "name": {
+      "ru": "Мидзуки",
+      "en": "Yumemizuki Mizuki"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "standard_5",
+    "releaseDate": "2025-02-10",
+    "icon": "/icons/characters/10000109.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 97,
+    "gameId": "10000110",
+    "name": {
+      "ru": "Иансан",
+      "en": "Iansan"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2025-03-24",
+    "icon": "/icons/characters/10000110.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 98,
+    "gameId": "10000111",
+    "name": {
+      "ru": "Вареса",
+      "en": "Varesa"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2025-03-24",
+    "icon": "/icons/characters/10000111.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 99,
+    "gameId": "10000112",
+    "name": {
+      "ru": "Эскофье",
+      "en": "Escoffier"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2025-05-05",
+    "icon": "/icons/characters/10000112.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 100,
+    "gameId": "10000113",
+    "name": {
+      "ru": "Ифа",
+      "en": "Ifa"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2025-05-05",
+    "icon": "/icons/characters/10000113.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 101,
+    "gameId": "10000114",
+    "name": {
+      "ru": "Скирк",
+      "en": "Skirk"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2025-06-16",
+    "icon": "/icons/characters/10000114.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 102,
+    "gameId": "10000115",
+    "name": {
+      "ru": "Далия",
+      "en": "Dahlia"
+    },
+    "rarity": 4,
+    "element": "hydro",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2025-06-16",
+    "icon": "/icons/characters/10000115.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 103,
+    "gameId": "10000116",
+    "name": {
+      "ru": "Инеффа",
+      "en": "Ineffa"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2025-07-28",
+    "icon": "/icons/characters/10000116.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 104,
+    "gameId": "10000119",
+    "name": {
+      "ru": "Лаума",
+      "en": "Lauma"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2025-09-08",
+    "icon": "/icons/characters/10000119.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 105,
+    "gameId": "10000121",
+    "name": {
+      "ru": "Айно",
+      "en": "Aino"
+    },
+    "rarity": 4,
+    "element": "hydro",
+    "weaponType": "claymore",
+    "costType": "epic_4",
+    "releaseDate": "2025-09-08",
+    "icon": "/icons/characters/10000121.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 106,
+    "gameId": "10000120",
+    "name": {
+      "ru": "Флинс",
+      "en": "Flins"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2025-09-30",
+    "icon": "/icons/characters/10000120.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 107,
+    "gameId": "10000117",
+    "name": {
+      "ru": "Манекен (м)",
+      "en": "Mannequin (M)"
+    },
+    "rarity": 5,
+    "element": null,
+    "weaponType": "sword",
+    "costType": "free_5",
+    "releaseDate": "2025-10-20",
+    "icon": "/icons/characters/10000117.webp",
+    "maxConstellation": 0,
+    "group": "mannequin",
+    "source": "yatta"
+  },
+  {
+    "id": 108,
+    "gameId": "10000118",
+    "name": {
+      "ru": "Манекен (ж)",
+      "en": "Mannequin (F)"
+    },
+    "rarity": 5,
+    "element": null,
+    "weaponType": "sword",
+    "costType": "free_5",
+    "releaseDate": "2025-10-20",
+    "icon": "/icons/characters/10000118.webp",
+    "maxConstellation": 0,
+    "group": "mannequin",
+    "source": "yatta"
+  },
+  {
+    "id": 109,
+    "gameId": "10000122",
+    "name": {
+      "ru": "Нефер",
+      "en": "Nefer"
+    },
+    "rarity": 5,
+    "element": "dendro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2025-10-20",
+    "icon": "/icons/characters/10000122.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 110,
+    "gameId": "10000123",
+    "name": {
+      "ru": "Дурин",
+      "en": "Durin"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2025-12-01",
+    "icon": "/icons/characters/10000123.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 111,
+    "gameId": "10000124",
+    "name": {
+      "ru": "Ягода",
+      "en": "Jahoda"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "bow",
+    "costType": "epic_4",
+    "releaseDate": "2025-12-01",
+    "icon": "/icons/characters/10000124.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 112,
+    "gameId": "10000125",
+    "name": {
+      "ru": "Коломбина",
+      "en": "Columbina"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2026-01-12",
+    "icon": "/icons/characters/10000125.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 113,
+    "gameId": "10000126",
+    "name": {
+      "ru": "Цзы Бай",
+      "en": "Zibai"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2026-02-03",
+    "icon": "/icons/characters/10000126.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 114,
+    "gameId": "10000127",
+    "name": {
+      "ru": "Иллуги",
+      "en": "Illuga"
+    },
+    "rarity": 4,
+    "element": "geo",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2026-02-03",
+    "icon": "/icons/characters/10000127.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 115,
+    "gameId": "10000128",
+    "name": {
+      "ru": "Варка",
+      "en": "Varka"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2026-02-23",
+    "icon": "/icons/characters/10000128.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 116,
+    "gameId": "10000130",
+    "name": {
+      "ru": "Линнея",
+      "en": "Linnea"
+    },
+    "rarity": 5,
+    "element": "geo",
+    "weaponType": "bow",
+    "costType": "event_5",
+    "releaseDate": "2026-04-06",
+    "icon": "/icons/characters/10000130.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 117,
+    "gameId": "10000131",
+    "name": {
+      "ru": "Николь",
+      "en": "Nicole"
+    },
+    "rarity": 5,
+    "element": "pyro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2026-05-18",
+    "icon": "/icons/characters/10000131.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 118,
+    "gameId": "10000132",
+    "name": {
+      "ru": "Прюн",
+      "en": "Prune"
+    },
+    "rarity": 4,
+    "element": "anemo",
+    "weaponType": "catalyst",
+    "costType": "epic_4",
+    "releaseDate": "2026-05-18",
+    "icon": "/icons/characters/10000132.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 119,
+    "gameId": "10000129",
+    "name": {
+      "ru": "Лоэн",
+      "en": "Lohen"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "polearm",
+    "costType": "event_5",
+    "releaseDate": "2026-06-09",
+    "icon": "/icons/characters/10000129.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 120,
+    "gameId": "10000133",
+    "name": {
+      "ru": "Сандроне",
+      "en": "Sandrone"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "claymore",
+    "costType": "event_5",
+    "releaseDate": "2026-06-29",
+    "icon": "/icons/characters/10000133.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 121,
+    "gameId": "10000148",
+    "name": {
+      "ru": "Алёша",
+      "en": "Alyosha"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "polearm",
+    "costType": "epic_4",
+    "releaseDate": "2026-08-10",
+    "icon": "/icons/characters/10000148.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 122,
+    "gameId": "10000150",
+    "name": {
+      "ru": "Одетта",
+      "en": "Odette"
+    },
+    "rarity": 5,
+    "element": "cryo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2026-08-10",
+    "icon": "/icons/characters/10000150.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 123,
+    "gameId": "10000140",
+    "name": {
+      "ru": "Водяница",
+      "en": "Vodyanitsa"
+    },
+    "rarity": 5,
+    "element": "hydro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2026-09-21",
+    "icon": "/icons/characters/10000140.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 124,
+    "gameId": "10000143",
+    "name": {
+      "ru": "Весна",
+      "en": "Vesna"
+    },
+    "rarity": 5,
+    "element": "anemo",
+    "weaponType": "sword",
+    "costType": "event_5",
+    "releaseDate": "2026-09-21",
+    "icon": "/icons/characters/10000143.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 125,
+    "gameId": "10000136",
+    "name": {
+      "ru": "Митя",
+      "en": "Mitya"
+    },
+    "rarity": 5,
+    "element": "electro",
+    "weaponType": "catalyst",
+    "costType": "event_5",
+    "releaseDate": "2026-11-02",
+    "icon": "/icons/characters/10000136.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  },
+  {
+    "id": 126,
+    "gameId": "10000137",
+    "name": {
+      "ru": "Валерий",
+      "en": "Valeriy"
+    },
+    "rarity": 4,
+    "element": "electro",
+    "weaponType": "sword",
+    "costType": "epic_4",
+    "releaseDate": "2026-11-02",
+    "icon": "/icons/characters/10000137.webp",
+    "maxConstellation": 6,
+    "group": null,
+    "source": "yatta"
+  }
+]

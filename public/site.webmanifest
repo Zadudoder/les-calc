@@ -1,0 +1,31 @@
+{
+  "name": "LES — калькулятор отрядов",
+  "short_name": "LES",
+  "description": "Калькулятор стоимости отрядов Genshin Impact по системе LES: L + E = S.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#5E0DAC",
+  "background_color": "#FBF7FF",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

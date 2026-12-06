@@ -1,0 +1,52 @@
+{
+  "name": "les-calc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "images": "node scripts/build-images.mjs",
+    "data:fetch": "node scripts/fetch-yatta.mjs",
+    "data:icons": "node scripts/icons.mjs",
+    "data:build": "node scripts/build-data.mjs",
+    "data:validate": "node scripts/validate-data.mjs",
+    "data:mark": "node scripts/mark.mjs",
+    "data:mark-all": "node scripts/mark-all.mjs",
+    "data:find": "node scripts/find.mjs",
+    "data:review": "node scripts/review.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.3.0",
+    "@iconify-json/lucide": "^1.2.164",
+    "@nuxt/icon": "^1.15.0",
+    "@nuxtjs/color-mode": "^4.2.0",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@tailwindcss/typography": "^0.5.20",
+    "@vueuse/core": "^15.1.0",
+    "lz-string": "^1.5.0",
+    "nuxt": "^3.21.11",
+    "vite-svg-loader": "^5.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@vue/test-utils": "^2.6.0",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.0"
+  }
+}

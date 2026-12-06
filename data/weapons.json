@@ -1,0 +1,3404 @@
+[
+  {
+    "id": 1,
+    "gameId": "11301",
+    "name": {
+      "ru": "Холодное лезвие",
+      "en": "Cool Steel"
+    },
+    "rarity": 3,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11301.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 2,
+    "gameId": "11302",
+    "name": {
+      "ru": "Предвестник зари",
+      "en": "Harbinger of Dawn"
+    },
+    "rarity": 3,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11302.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 3,
+    "gameId": "11303",
+    "name": {
+      "ru": "Меч путешественника",
+      "en": "Traveler's Handy Sword"
+    },
+    "rarity": 3,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11303.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 4,
+    "gameId": "11304",
+    "name": {
+      "ru": "Тёмный железный меч",
+      "en": "Dark Iron Sword"
+    },
+    "rarity": 3,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11304.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 5,
+    "gameId": "11305",
+    "name": {
+      "ru": "Филейный нож",
+      "en": "Fillet Blade"
+    },
+    "rarity": 3,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11305.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 6,
+    "gameId": "11306",
+    "name": {
+      "ru": "Меч небесного всадника",
+      "en": "Skyrider Sword"
+    },
+    "rarity": 3,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11306.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 7,
+    "gameId": "11401",
+    "name": {
+      "ru": "Меч Фавония",
+      "en": "Favonius Sword"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11401.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 8,
+    "gameId": "11402",
+    "name": {
+      "ru": "Меч-флейта",
+      "en": "The Flute"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11402.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 9,
+    "gameId": "11403",
+    "name": {
+      "ru": "Церемониальный меч",
+      "en": "Sacrificial Sword"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11403.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 10,
+    "gameId": "11404",
+    "name": {
+      "ru": "Меч аристократов",
+      "en": "Royal Longsword"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11404.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 11,
+    "gameId": "11405",
+    "name": {
+      "ru": "Драконий рык",
+      "en": "Lion's Roar"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11405.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 12,
+    "gameId": "11406",
+    "name": {
+      "ru": "Прототип: Злоба",
+      "en": "Prototype Rancour"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11406.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 13,
+    "gameId": "11407",
+    "name": {
+      "ru": "Стальное жало",
+      "en": "Iron Sting"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11407.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 14,
+    "gameId": "11408",
+    "name": {
+      "ru": "Черногорский длинный меч",
+      "en": "Blackcliff Longsword"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11408.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 15,
+    "gameId": "11409",
+    "name": {
+      "ru": "Чёрный меч",
+      "en": "The Black Sword"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11409.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 16,
+    "gameId": "11410",
+    "name": {
+      "ru": "Вспышка во тьме",
+      "en": "The Alley Flash"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11410.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 17,
+    "gameId": "11412",
+    "name": {
+      "ru": "Меч нисхождения",
+      "en": "Sword of Descension"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11412.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 18,
+    "gameId": "11413",
+    "name": {
+      "ru": "Осквернённое желание",
+      "en": "Festering Desire"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11413.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 19,
+    "gameId": "11414",
+    "name": {
+      "ru": "Амэнома Кагэути",
+      "en": "Amenoma Kageuchi"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11414.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 20,
+    "gameId": "11415",
+    "name": {
+      "ru": "Киноварное веретено",
+      "en": "Cinnabar Spindle"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11415.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 21,
+    "gameId": "11416",
+    "name": {
+      "ru": "Кагоцурубэ Иссин",
+      "en": "Kagotsurube Isshin"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11416.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 22,
+    "gameId": "11417",
+    "name": {
+      "ru": "Деревянный клинок",
+      "en": "Sapwood Blade"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11417.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 23,
+    "gameId": "11418",
+    "name": {
+      "ru": "Лунное сияние ксифоса",
+      "en": "Xiphos' Moonlight"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11418.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 24,
+    "gameId": "11422",
+    "name": {
+      "ru": "Токабо сигурэ",
+      "en": "Toukabou Shigure"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11422.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 25,
+    "gameId": "11424",
+    "name": {
+      "ru": "Волчий клык",
+      "en": "Wolf-Fang"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11424.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 26,
+    "gameId": "11425",
+    "name": {
+      "ru": "Грандиозный финал глубин",
+      "en": "Finale of the Deep"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11425.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 27,
+    "gameId": "11426",
+    "name": {
+      "ru": "Перевозчик Флёв Сандр",
+      "en": "Fleuve Cendre Ferryman"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11426.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 28,
+    "gameId": "11427",
+    "name": {
+      "ru": "Верфь",
+      "en": "The Dockhand's Assistant"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11427.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 29,
+    "gameId": "11428",
+    "name": {
+      "ru": "Меч Нарциссенкрейца",
+      "en": "Sword of Narzissenkreuz"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11428.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 30,
+    "gameId": "11430",
+    "name": {
+      "ru": "Крепкая кость",
+      "en": "Sturdy Bone"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11430.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 31,
+    "gameId": "11431",
+    "name": {
+      "ru": "Флейта Эспицаль",
+      "en": "Flute of Ezpitzal"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11431.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 32,
+    "gameId": "11432",
+    "name": {
+      "ru": "Бедствие Эшу",
+      "en": "Calamity of Eshu"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11432.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 33,
+    "gameId": "11433",
+    "name": {
+      "ru": "Зов безмятежности",
+      "en": "Serenity's Call"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11433.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 34,
+    "gameId": "11434",
+    "name": {
+      "ru": "Рассвет прядильщицы луны",
+      "en": "Moonweaver's Dawn"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11434.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 35,
+    "gameId": "11435",
+    "name": {
+      "ru": "Расплавленный клинок еретика",
+      "en": "Heretic's Molten Blade"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11435.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 36,
+    "gameId": "11436",
+    "name": {
+      "ru": "Источник пламени",
+      "en": "Emberwell"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11436.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 37,
+    "gameId": "11437",
+    "name": {
+      "ru": "Новая ветвь",
+      "en": "New Bough"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11437.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 38,
+    "gameId": "11438",
+    "name": {
+      "ru": "Серебряный свет",
+      "en": "Silver Light"
+    },
+    "rarity": 4,
+    "type": "sword",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11438.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 39,
+    "gameId": "11501",
+    "name": {
+      "ru": "Меч Сокола",
+      "en": "Aquila Favonia"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11501.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 40,
+    "gameId": "11502",
+    "name": {
+      "ru": "Небесный меч",
+      "en": "Skyward Blade"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11502.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 41,
+    "gameId": "11503",
+    "name": {
+      "ru": "Клятва свободы",
+      "en": "Freedom-Sworn"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11503.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 42,
+    "gameId": "11504",
+    "name": {
+      "ru": "Кромсатель пиков",
+      "en": "Summit Shaper"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11504.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 43,
+    "gameId": "11505",
+    "name": {
+      "ru": "Драгоценный омут",
+      "en": "Primordial Jade Cutter"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11505.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 44,
+    "gameId": "11509",
+    "name": {
+      "ru": "Рассекающий туман",
+      "en": "Mistsplitter Reforged"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11509.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 45,
+    "gameId": "11510",
+    "name": {
+      "ru": "Харан гэппаку фуцу",
+      "en": "Haran Geppaku Futsu"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11510.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 46,
+    "gameId": "11511",
+    "name": {
+      "ru": "Ключ Хадж-нисут",
+      "en": "Key of Khaj-Nisut"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11511.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 47,
+    "gameId": "11512",
+    "name": {
+      "ru": "Свет лиственного разреза",
+      "en": "Light of Foliar Incision"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11512.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 48,
+    "gameId": "11513",
+    "name": {
+      "ru": "Блеск тихих вод",
+      "en": "Splendor of Tranquil Waters"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11513.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 49,
+    "gameId": "11514",
+    "name": {
+      "ru": "Ураку мисугири",
+      "en": "Uraku Misugiri"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11514.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 50,
+    "gameId": "11515",
+    "name": {
+      "ru": "Отпущение грехов",
+      "en": "Absolution"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11515.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 51,
+    "gameId": "11516",
+    "name": {
+      "ru": "Песнь патруля пиков",
+      "en": "Peak Patrol Song"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11516.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 52,
+    "gameId": "11517",
+    "name": {
+      "ru": "Лазурное сияние",
+      "en": "Azurelight"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11517.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 53,
+    "gameId": "11518",
+    "name": {
+      "ru": "Атаме артис",
+      "en": "Athame Artis"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11518.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 54,
+    "gameId": "11519",
+    "name": {
+      "ru": "Светоносный осколок луны",
+      "en": "Lightbearing Moonshard"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11519.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 55,
+    "gameId": "11520",
+    "name": {
+      "ru": "Морозное перо белого озера",
+      "en": "Whitelake Frostfeather"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11520.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 56,
+    "gameId": "11521",
+    "name": {
+      "ru": "Клинок озарения",
+      "en": "Exaiphanes Blade"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11521.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 57,
+    "gameId": "11522",
+    "name": {
+      "ru": "За пределами кокона",
+      "en": "Beyond the Chrysalis"
+    },
+    "rarity": 5,
+    "type": "sword",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/11522.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 58,
+    "gameId": "12301",
+    "name": {
+      "ru": "Металлическая тень",
+      "en": "Ferrous Shadow"
+    },
+    "rarity": 3,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12301.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 59,
+    "gameId": "12302",
+    "name": {
+      "ru": "Меч драконьей крови",
+      "en": "Bloodtainted Greatsword"
+    },
+    "rarity": 3,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12302.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 60,
+    "gameId": "12303",
+    "name": {
+      "ru": "Меч из белого железа",
+      "en": "White Iron Greatsword"
+    },
+    "rarity": 3,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12303.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 61,
+    "gameId": "12305",
+    "name": {
+      "ru": "Дубина переговоров",
+      "en": "Debate Club"
+    },
+    "rarity": 3,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12305.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 62,
+    "gameId": "12306",
+    "name": {
+      "ru": "Большой меч небесного всадника",
+      "en": "Skyrider Greatsword"
+    },
+    "rarity": 3,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12306.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 63,
+    "gameId": "12401",
+    "name": {
+      "ru": "Двуручный меч Фавония",
+      "en": "Favonius Greatsword"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12401.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 64,
+    "gameId": "12402",
+    "name": {
+      "ru": "Меч-колокол",
+      "en": "The Bell"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12402.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 65,
+    "gameId": "12403",
+    "name": {
+      "ru": "Церемониальный двуручный меч",
+      "en": "Sacrificial Greatsword"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12403.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 66,
+    "gameId": "12404",
+    "name": {
+      "ru": "Королевский двуручный меч",
+      "en": "Royal Greatsword"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12404.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 67,
+    "gameId": "12405",
+    "name": {
+      "ru": "Дождерез",
+      "en": "Rainslasher"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12405.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 68,
+    "gameId": "12406",
+    "name": {
+      "ru": "Прототип: Архаичный",
+      "en": "Prototype Archaic"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12406.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 69,
+    "gameId": "12407",
+    "name": {
+      "ru": "Белая тень",
+      "en": "Whiteblind"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12407.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 70,
+    "gameId": "12408",
+    "name": {
+      "ru": "Черногорская бритва",
+      "en": "Blackcliff Slasher"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12408.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 71,
+    "gameId": "12409",
+    "name": {
+      "ru": "Меч драконьей кости",
+      "en": "Serpent Spine"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12409.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 72,
+    "gameId": "12410",
+    "name": {
+      "ru": "Каменный меч",
+      "en": "Lithic Blade"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12410.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 73,
+    "gameId": "12411",
+    "name": {
+      "ru": "Заснеженное звёздное серебро",
+      "en": "Snow-Tombed Starsilver"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12411.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 74,
+    "gameId": "12412",
+    "name": {
+      "ru": "Благодатный владыка вод",
+      "en": "Luxurious Sea-Lord"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12412.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 75,
+    "gameId": "12414",
+    "name": {
+      "ru": "Кацурагикири Нагамаса",
+      "en": "Katsuragikiri Nagamasa"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12414.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 76,
+    "gameId": "12415",
+    "name": {
+      "ru": "Аквамарин Махайры",
+      "en": "Makhaira Aquamarine"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12415.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 77,
+    "gameId": "12416",
+    "name": {
+      "ru": "Акуомару",
+      "en": "Akuoumaru"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12416.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 78,
+    "gameId": "12417",
+    "name": {
+      "ru": "Регалия леса",
+      "en": "Forest Regalia"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12417.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 79,
+    "gameId": "12418",
+    "name": {
+      "ru": "Цветок в латах",
+      "en": "Mailed Flower"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12418.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 80,
+    "gameId": "12424",
+    "name": {
+      "ru": "Говорящая палица",
+      "en": "Talking Stick"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12424.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 81,
+    "gameId": "12425",
+    "name": {
+      "ru": "Тень волны",
+      "en": "Tidal Shadow"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12425.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 82,
+    "gameId": "12426",
+    "name": {
+      "ru": "«Магический супермеч высшего владыки»",
+      "en": "\"Ultimate Overlord's Mega Magic Sword\""
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12426.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 83,
+    "gameId": "12427",
+    "name": {
+      "ru": "Переносная мотопила",
+      "en": "Portable Power Saw"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12427.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 84,
+    "gameId": "12430",
+    "name": {
+      "ru": "Плодотворный крюк",
+      "en": "Fruitful Hook"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12430.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 85,
+    "gameId": "12431",
+    "name": {
+      "ru": "Сотрясающий землю",
+      "en": "Earth Shaker"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12431.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 86,
+    "gameId": "12432",
+    "name": {
+      "ru": "Выкованное пламенем озарение",
+      "en": "Flame-Forged Insight"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12432.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 87,
+    "gameId": "12433",
+    "name": {
+      "ru": "Мастер-ключ",
+      "en": "Master Key"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12433.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 88,
+    "gameId": "12435",
+    "name": {
+      "ru": "Творение золотой мелодии",
+      "en": "Forged by the Golden Melody"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12435.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 89,
+    "gameId": "12436",
+    "name": {
+      "ru": "Клинок искупления",
+      "en": "Blade of Atonement"
+    },
+    "rarity": 4,
+    "type": "claymore",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12436.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 90,
+    "gameId": "12501",
+    "name": {
+      "ru": "Небесное величие",
+      "en": "Skyward Pride"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12501.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 91,
+    "gameId": "12502",
+    "name": {
+      "ru": "Волчья погибель",
+      "en": "Wolf's Gravestone"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12502.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 92,
+    "gameId": "12503",
+    "name": {
+      "ru": "Песнь разбитых сосен",
+      "en": "Song of Broken Pines"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12503.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 93,
+    "gameId": "12504",
+    "name": {
+      "ru": "Некованый",
+      "en": "The Unforged"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12504.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 94,
+    "gameId": "12510",
+    "name": {
+      "ru": "Краснорогий камнеруб",
+      "en": "Redhorn Stonethresher"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12510.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 95,
+    "gameId": "12511",
+    "name": {
+      "ru": "Маяк тростникового моря",
+      "en": "Beacon of the Reed Sea"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12511.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 96,
+    "gameId": "12512",
+    "name": {
+      "ru": "Вердикт",
+      "en": "Verdict"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12512.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 97,
+    "gameId": "12513",
+    "name": {
+      "ru": "Клык Горного короля",
+      "en": "Fang of the Mountain King"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12513.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 98,
+    "gameId": "12514",
+    "name": {
+      "ru": "Тысяча ослепительных солнц",
+      "en": "A Thousand Blazing Suns"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12514.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 99,
+    "gameId": "12515",
+    "name": {
+      "ru": "Подвиг могучего волка",
+      "en": "Gest of the Mighty Wolf"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12515.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 100,
+    "gameId": "12516",
+    "name": {
+      "ru": "Чайная ложка трансцендентности",
+      "en": "A Teaspoon of Transcendence"
+    },
+    "rarity": 5,
+    "type": "claymore",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/12516.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 101,
+    "gameId": "13301",
+    "name": {
+      "ru": "Белая кисть",
+      "en": "White Tassel"
+    },
+    "rarity": 3,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13301.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 102,
+    "gameId": "13302",
+    "name": {
+      "ru": "Алебарда Миллелита",
+      "en": "Halberd"
+    },
+    "rarity": 3,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13302.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 103,
+    "gameId": "13303",
+    "name": {
+      "ru": "Чёрная кисть",
+      "en": "Black Tassel"
+    },
+    "rarity": 3,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13303.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 104,
+    "gameId": "13401",
+    "name": {
+      "ru": "Гроза драконов",
+      "en": "Dragon's Bane"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13401.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 105,
+    "gameId": "13402",
+    "name": {
+      "ru": "Прототип: Звёздный блеск",
+      "en": "Prototype Starglitter"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13402.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 106,
+    "gameId": "13403",
+    "name": {
+      "ru": "Пика полумесяца",
+      "en": "Crescent Pike"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13403.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 107,
+    "gameId": "13404",
+    "name": {
+      "ru": "Черногорская пика",
+      "en": "Blackcliff Pole"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13404.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 108,
+    "gameId": "13405",
+    "name": {
+      "ru": "Смертельный бой",
+      "en": "Deathmatch"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13405.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 109,
+    "gameId": "13406",
+    "name": {
+      "ru": "Каменное копьё",
+      "en": "Lithic Spear"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13406.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 110,
+    "gameId": "13407",
+    "name": {
+      "ru": "Копьё Фавония",
+      "en": "Favonius Lance"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13407.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 111,
+    "gameId": "13408",
+    "name": {
+      "ru": "Королевское копьё",
+      "en": "Royal Spear"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13408.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 112,
+    "gameId": "13409",
+    "name": {
+      "ru": "Копьё Драконьего хребта",
+      "en": "Dragonspine Spear"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13409.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 113,
+    "gameId": "13414",
+    "name": {
+      "ru": "Крест-копьё Китаин",
+      "en": "Kitain Cross Spear"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13414.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 114,
+    "gameId": "13415",
+    "name": {
+      "ru": "«Улов»",
+      "en": "\"The Catch\""
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13415.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 115,
+    "gameId": "13416",
+    "name": {
+      "ru": "Режущий волны плавник",
+      "en": "Wavebreaker's Fin"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13416.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 116,
+    "gameId": "13417",
+    "name": {
+      "ru": "Пронзающий луну",
+      "en": "Moonpiercer"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13417.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 117,
+    "gameId": "13419",
+    "name": {
+      "ru": "Копьё послания ветров",
+      "en": "Missive Windspear"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13419.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 118,
+    "gameId": "13424",
+    "name": {
+      "ru": "Баллада фьордов",
+      "en": "Ballad of the Fjords"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13424.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 119,
+    "gameId": "13425",
+    "name": {
+      "ru": "Справедливая награда",
+      "en": "Rightful Reward"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13425.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 120,
+    "gameId": "13426",
+    "name": {
+      "ru": "Диалог пустынных мудрецов",
+      "en": "Dialogues of the Desert Sages"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13426.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 121,
+    "gameId": "13427",
+    "name": {
+      "ru": "Бур рудоискателя",
+      "en": "Prospector's Drill"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13427.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 122,
+    "gameId": "13430",
+    "name": {
+      "ru": "Крепящий горы шип",
+      "en": "Mountain-Bracing Bolt"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13430.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 123,
+    "gameId": "13431",
+    "name": {
+      "ru": "След радуги",
+      "en": "Footprint of the Rainbow"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13431.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 124,
+    "gameId": "13432",
+    "name": {
+      "ru": "Тамаюратэй но оханаси",
+      "en": "Tamayuratei no Ohanashi"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13432.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 125,
+    "gameId": "13433",
+    "name": {
+      "ru": "Лопата старателя",
+      "en": "Prospector's Shovel"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13433.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 126,
+    "gameId": "13434",
+    "name": {
+      "ru": "Посох жертвующей",
+      "en": "Sacrificer's Staff"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13434.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 127,
+    "gameId": "13435",
+    "name": {
+      "ru": "Морозное дыхание",
+      "en": "Frostbreath"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13435.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 128,
+    "gameId": "13436",
+    "name": {
+      "ru": "Песнь бдения",
+      "en": "Song of the Vigil"
+    },
+    "rarity": 4,
+    "type": "polearm",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13436.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 129,
+    "gameId": "13501",
+    "name": {
+      "ru": "Посох Хомы",
+      "en": "Staff of Homa"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13501.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 130,
+    "gameId": "13502",
+    "name": {
+      "ru": "Небесная ось",
+      "en": "Skyward Spine"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13502.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 131,
+    "gameId": "13504",
+    "name": {
+      "ru": "Покоритель вихря",
+      "en": "Vortex Vanquisher"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13504.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 132,
+    "gameId": "13505",
+    "name": {
+      "ru": "Нефритовый коршун",
+      "en": "Primordial Jade Winged-Spear"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13505.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 133,
+    "gameId": "13507",
+    "name": {
+      "ru": "Усмиритель бед",
+      "en": "Calamity Queller"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13507.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 134,
+    "gameId": "13509",
+    "name": {
+      "ru": "Сияющая жатва",
+      "en": "Engulfing Lightning"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13509.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 135,
+    "gameId": "13511",
+    "name": {
+      "ru": "Посох алых песков",
+      "en": "Staff of the Scarlet Sands"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13511.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 136,
+    "gameId": "13512",
+    "name": {
+      "ru": "Очертания алой луны",
+      "en": "Crimson Moon's Semblance"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13512.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 137,
+    "gameId": "13513",
+    "name": {
+      "ru": "Элегия Люмидус",
+      "en": "Lumidouce Elegy"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13513.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 138,
+    "gameId": "13514",
+    "name": {
+      "ru": "Симфонист ароматов",
+      "en": "Symphonist of Scents"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13514.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 139,
+    "gameId": "13515",
+    "name": {
+      "ru": "Расколотый ореол",
+      "en": "Fractured Halo"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13515.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 140,
+    "gameId": "13516",
+    "name": {
+      "ru": "Окровавленные руины",
+      "en": "Bloodsoaked Ruins"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13516.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 141,
+    "gameId": "13517",
+    "name": {
+      "ru": "Бедствие и раскаяние",
+      "en": "Disaster and Remorse"
+    },
+    "rarity": 5,
+    "type": "polearm",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/13517.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 142,
+    "gameId": "14301",
+    "name": {
+      "ru": "Руководство по магии",
+      "en": "Magic Guide"
+    },
+    "rarity": 3,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14301.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 143,
+    "gameId": "14302",
+    "name": {
+      "ru": "Эпос о драконоборцах",
+      "en": "Thrilling Tales of Dragon Slayers"
+    },
+    "rarity": 3,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14302.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 144,
+    "gameId": "14303",
+    "name": {
+      "ru": "Потусторонняя история",
+      "en": "Otherworldly Story"
+    },
+    "rarity": 3,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14303.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 145,
+    "gameId": "14304",
+    "name": {
+      "ru": "Изумрудный шар",
+      "en": "Emerald Orb"
+    },
+    "rarity": 3,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14304.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 146,
+    "gameId": "14305",
+    "name": {
+      "ru": "Парный нефрит",
+      "en": "Twin Nephrite"
+    },
+    "rarity": 3,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14305.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 147,
+    "gameId": "14401",
+    "name": {
+      "ru": "Кодекс Фавония",
+      "en": "Favonius Codex"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14401.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 148,
+    "gameId": "14402",
+    "name": {
+      "ru": "Песнь странника",
+      "en": "The Widsith"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14402.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 149,
+    "gameId": "14403",
+    "name": {
+      "ru": "Церемониальные мемуары",
+      "en": "Sacrificial Fragments"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14403.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 150,
+    "gameId": "14404",
+    "name": {
+      "ru": "Королевский гримуар",
+      "en": "Royal Grimoire"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14404.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 151,
+    "gameId": "14405",
+    "name": {
+      "ru": "Солнечная жемчужина",
+      "en": "Solar Pearl"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14405.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 152,
+    "gameId": "14406",
+    "name": {
+      "ru": "Прототип: Янтарь",
+      "en": "Prototype Amber"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14406.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 153,
+    "gameId": "14407",
+    "name": {
+      "ru": "Морской атлас",
+      "en": "Mappa Mare"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14407.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 154,
+    "gameId": "14408",
+    "name": {
+      "ru": "Черногорский агат",
+      "en": "Blackcliff Agate"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14408.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 155,
+    "gameId": "14409",
+    "name": {
+      "ru": "Око сознания",
+      "en": "Eye of Perception"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14409.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 156,
+    "gameId": "14410",
+    "name": {
+      "ru": "Вино и песни",
+      "en": "Wine and Song"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14410.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 157,
+    "gameId": "14412",
+    "name": {
+      "ru": "Плод вечной мерзлоты",
+      "en": "Frostbearer"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14412.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 158,
+    "gameId": "14413",
+    "name": {
+      "ru": "Истории Додоко",
+      "en": "Dodoco Tales"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14413.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 159,
+    "gameId": "14414",
+    "name": {
+      "ru": "Кольцо Хакусин",
+      "en": "Hakushin Ring"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14414.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 160,
+    "gameId": "14415",
+    "name": {
+      "ru": "Око клятвы",
+      "en": "Oathsworn Eye"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14415.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 161,
+    "gameId": "14416",
+    "name": {
+      "ru": "Скитающаяся звезда",
+      "en": "Wandering Evenstar"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14416.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 162,
+    "gameId": "14417",
+    "name": {
+      "ru": "Плод восполнения",
+      "en": "Fruit of Fulfillment"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14417.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 163,
+    "gameId": "14424",
+    "name": {
+      "ru": "Жертвенный нефрит",
+      "en": "Sacrificial Jade"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14424.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 164,
+    "gameId": "14425",
+    "name": {
+      "ru": "Сверкание чистых вод",
+      "en": "Flowing Purity"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14425.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 165,
+    "gameId": "14426",
+    "name": {
+      "ru": "Песнь необъятной лазури",
+      "en": "Ballad of the Boundless Blue"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14426.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 166,
+    "gameId": "14427",
+    "name": {
+      "ru": "Пепельный рог",
+      "en": "Ash-Graven Drinking Horn"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14427.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 167,
+    "gameId": "14430",
+    "name": {
+      "ru": "Вихрь на волнах",
+      "en": "Waveriding Whirl"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14430.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 168,
+    "gameId": "14431",
+    "name": {
+      "ru": "Кольцо Яшче",
+      "en": "Ring of Yaxche"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14431.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 169,
+    "gameId": "14432",
+    "name": {
+      "ru": "Лютня ткача света",
+      "en": "Etherlight Spindlelute"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14432.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 170,
+    "gameId": "14433",
+    "name": {
+      "ru": "Фонарь чёрной сердцевины",
+      "en": "Blackmarrow Lantern"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14433.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 171,
+    "gameId": "14434",
+    "name": {
+      "ru": "Рассветный иней",
+      "en": "Dawning Frost"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14434.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 172,
+    "gameId": "14435",
+    "name": {
+      "ru": "Игры королей",
+      "en": "Clash of Kings"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14435.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 173,
+    "gameId": "14436",
+    "name": {
+      "ru": "Отголоски сердца",
+      "en": "Echoes of the Heart"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14436.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 174,
+    "gameId": "14437",
+    "name": {
+      "ru": "Застывшее сердце зимы",
+      "en": "Winter's Heavy Heart"
+    },
+    "rarity": 4,
+    "type": "catalyst",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14437.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 175,
+    "gameId": "14501",
+    "name": {
+      "ru": "Небесный атлас",
+      "en": "Skyward Atlas"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14501.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 176,
+    "gameId": "14502",
+    "name": {
+      "ru": "Молитва святым ветрам",
+      "en": "Lost Prayer to the Sacred Winds"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14502.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 177,
+    "gameId": "14504",
+    "name": {
+      "ru": "Память о пыли",
+      "en": "Memory of Dust"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14504.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 178,
+    "gameId": "14505",
+    "name": {
+      "ru": "Великолепие лазурного свода",
+      "en": "Jadefall's Splendor"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14505.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 179,
+    "gameId": "14506",
+    "name": {
+      "ru": "Вечное лунное сияние",
+      "en": "Everlasting Moonglow"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14506.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 180,
+    "gameId": "14509",
+    "name": {
+      "ru": "Истина кагура",
+      "en": "Kagura's Verity"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14509.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 181,
+    "gameId": "14511",
+    "name": {
+      "ru": "Сновидения тысячи ночей",
+      "en": "A Thousand Floating Dreams"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14511.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 182,
+    "gameId": "14512",
+    "name": {
+      "ru": "Воспоминания Тулайтуллы",
+      "en": "Tulaytullah's Remembrance"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14512.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 183,
+    "gameId": "14513",
+    "name": {
+      "ru": "Казначейский надзор",
+      "en": "Cashflow Supervision"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14513.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 184,
+    "gameId": "14514",
+    "name": {
+      "ru": "Обряд вечного течения",
+      "en": "Tome of the Eternal Flow"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14514.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 185,
+    "gameId": "14515",
+    "name": {
+      "ru": "Звонкий клич журавля",
+      "en": "Crane's Echoing Call"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14515.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 186,
+    "gameId": "14516",
+    "name": {
+      "ru": "Лови волну",
+      "en": "Surf's Up"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14516.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 187,
+    "gameId": "14517",
+    "name": {
+      "ru": "Бдение взывающего к звёздам",
+      "en": "Starcaller's Watch"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14517.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 188,
+    "gameId": "14518",
+    "name": {
+      "ru": "Сон солнечным утром",
+      "en": "Sunny Morning Sleep-In"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14518.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 189,
+    "gameId": "14519",
+    "name": {
+      "ru": "Переливающиеся чаяния",
+      "en": "Vivid Notions"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14519.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 190,
+    "gameId": "14520",
+    "name": {
+      "ru": "Зеркало прядильщицы ночи",
+      "en": "Nightweaver's Looking Glass"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14520.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 191,
+    "gameId": "14521",
+    "name": {
+      "ru": "Шкатулка истин",
+      "en": "Reliquary of Truth"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14521.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 192,
+    "gameId": "14522",
+    "name": {
+      "ru": "Вызов ноктюрна",
+      "en": "Nocturne's Curtain Call"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14522.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 193,
+    "gameId": "14523",
+    "name": {
+      "ru": "Гептада ангела",
+      "en": "Angelos' Heptades"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14523.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 194,
+    "gameId": "14524",
+    "name": {
+      "ru": "Ода водоворота",
+      "en": "Hymn of the Maelstrom"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14524.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 195,
+    "gameId": "14525",
+    "name": {
+      "ru": "Звёздный указ",
+      "en": "Starsealed Edict"
+    },
+    "rarity": 5,
+    "type": "catalyst",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/14525.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 196,
+    "gameId": "15301",
+    "name": {
+      "ru": "Лук ворона",
+      "en": "Raven Bow"
+    },
+    "rarity": 3,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15301.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 197,
+    "gameId": "15302",
+    "name": {
+      "ru": "Клятва стрелка",
+      "en": "Sharpshooter's Oath"
+    },
+    "rarity": 3,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15302.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 198,
+    "gameId": "15303",
+    "name": {
+      "ru": "Изогнутый лук",
+      "en": "Recurve Bow"
+    },
+    "rarity": 3,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15303.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 199,
+    "gameId": "15304",
+    "name": {
+      "ru": "Рогатка",
+      "en": "Slingshot"
+    },
+    "rarity": 3,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15304.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 200,
+    "gameId": "15305",
+    "name": {
+      "ru": "Посыльный",
+      "en": "Messenger"
+    },
+    "rarity": 3,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15305.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 201,
+    "gameId": "15401",
+    "name": {
+      "ru": "Боевой лук Фавония",
+      "en": "Favonius Warbow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15401.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 202,
+    "gameId": "15402",
+    "name": {
+      "ru": "Бесструнный",
+      "en": "The Stringless"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15402.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 203,
+    "gameId": "15403",
+    "name": {
+      "ru": "Церемониальный лук",
+      "en": "Sacrificial Bow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15403.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 204,
+    "gameId": "15404",
+    "name": {
+      "ru": "Королевский лук",
+      "en": "Royal Bow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15404.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 205,
+    "gameId": "15405",
+    "name": {
+      "ru": "Ржавый лук",
+      "en": "Rust"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15405.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 206,
+    "gameId": "15406",
+    "name": {
+      "ru": "Прототип: Полумесяц",
+      "en": "Prototype Crescent"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15406.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 207,
+    "gameId": "15407",
+    "name": {
+      "ru": "Составной лук",
+      "en": "Compound Bow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15407.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 208,
+    "gameId": "15408",
+    "name": {
+      "ru": "Черногорский боевой лук",
+      "en": "Blackcliff Warbow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15408.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 209,
+    "gameId": "15409",
+    "name": {
+      "ru": "Зелёный лук",
+      "en": "The Viridescent Hunt"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15409.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 210,
+    "gameId": "15410",
+    "name": {
+      "ru": "Охотник во тьме",
+      "en": "Alley Hunter"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15410.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 211,
+    "gameId": "15411",
+    "name": {
+      "ru": "Гаснущие сумерки",
+      "en": "Fading Twilight"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15411.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 212,
+    "gameId": "15412",
+    "name": {
+      "ru": "Вальс Нирваны Ночи",
+      "en": "Mitternachts Waltz"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15412.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 213,
+    "gameId": "15413",
+    "name": {
+      "ru": "Ода анемонии",
+      "en": "Windblume Ode"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15413.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 214,
+    "gameId": "15414",
+    "name": {
+      "ru": "Хамаюми",
+      "en": "Hamayumi"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15414.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 215,
+    "gameId": "15415",
+    "name": {
+      "ru": "Хищник",
+      "en": "Predator"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15415.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 216,
+    "gameId": "15416",
+    "name": {
+      "ru": "Луна Моун",
+      "en": "Mouun's Moon"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15416.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 217,
+    "gameId": "15417",
+    "name": {
+      "ru": "Приближённый короля",
+      "en": "King's Squire"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15417.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 218,
+    "gameId": "15418",
+    "name": {
+      "ru": "Иссушитель",
+      "en": "End of the Line"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15418.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 219,
+    "gameId": "15419",
+    "name": {
+      "ru": "Клюв ибиса",
+      "en": "Ibis Piercer"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15419.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 220,
+    "gameId": "15424",
+    "name": {
+      "ru": "Наследник слепящего солнца",
+      "en": "Scion of the Blazing Sun"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15424.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 221,
+    "gameId": "15425",
+    "name": {
+      "ru": "Мелодия покоя",
+      "en": "Song of Stillness"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15425.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 222,
+    "gameId": "15426",
+    "name": {
+      "ru": "Выкованный из облаков",
+      "en": "Cloudforged"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15426.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 223,
+    "gameId": "15427",
+    "name": {
+      "ru": "Дальномер",
+      "en": "Range Gauge"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15427.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 224,
+    "gameId": "15430",
+    "name": {
+      "ru": "Украшенные цветами перья",
+      "en": "Flower-Wreathed Feathers"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15430.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 225,
+    "gameId": "15431",
+    "name": {
+      "ru": "Разбивающий цепи",
+      "en": "Chain Breaker"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15431.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 226,
+    "gameId": "15432",
+    "name": {
+      "ru": "Каденция одиночества",
+      "en": "Sequence of Solitude"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15432.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 227,
+    "gameId": "15433",
+    "name": {
+      "ru": "Крюк силка",
+      "en": "Snare Hook"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15433.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 228,
+    "gameId": "15434",
+    "name": {
+      "ru": "Струны дождя радужного змея",
+      "en": "Rainbow Serpent's Rain Bow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15434.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 229,
+    "gameId": "15435",
+    "name": {
+      "ru": "Поникшая артемизия",
+      "en": "Jade Vista"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15435.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 230,
+    "gameId": "15436",
+    "name": {
+      "ru": "Завет льда и снега",
+      "en": "Covenant of Frost and Snow"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "free_any",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15436.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 231,
+    "gameId": "15437",
+    "name": {
+      "ru": "Напевы нежного ветра",
+      "en": "Breezeborne Refrain"
+    },
+    "rarity": 4,
+    "type": "bow",
+    "costType": "paid_4",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15437.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 232,
+    "gameId": "15501",
+    "name": {
+      "ru": "Небесное крыло",
+      "en": "Skyward Harp"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15501.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 233,
+    "gameId": "15502",
+    "name": {
+      "ru": "Лук Амос",
+      "en": "Amos' Bow"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "standard_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15502.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 234,
+    "gameId": "15503",
+    "name": {
+      "ru": "Элегия погибели",
+      "en": "Elegy for the End"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15503.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 235,
+    "gameId": "15507",
+    "name": {
+      "ru": "Полярная звезда",
+      "en": "Polar Star"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15507.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 236,
+    "gameId": "15508",
+    "name": {
+      "ru": "Аква симулякрум",
+      "en": "Aqua Simulacra"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15508.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 237,
+    "gameId": "15509",
+    "name": {
+      "ru": "Громовой пульс",
+      "en": "Thundering Pulse"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15509.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 238,
+    "gameId": "15511",
+    "name": {
+      "ru": "Охотничья тропа",
+      "en": "Hunter's Path"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15511.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 239,
+    "gameId": "15512",
+    "name": {
+      "ru": "Первый великий фокус",
+      "en": "The First Great Magic"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15512.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 240,
+    "gameId": "15513",
+    "name": {
+      "ru": "Сердечные струны дождя",
+      "en": "Silvershower Heartstrings"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15513.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 241,
+    "gameId": "15514",
+    "name": {
+      "ru": "Алое перо звёздного грифа",
+      "en": "Astral Vulture's Crimson Plumage"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15514.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 242,
+    "gameId": "15515",
+    "name": {
+      "ru": "Хроники рассвета",
+      "en": "The Daybreak Chronicles"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15515.webp",
+    "source": "yatta"
+  },
+  {
+    "id": 243,
+    "gameId": "15516",
+    "name": {
+      "ru": "Золотая клятва льда",
+      "en": "Golden Frostbound Oath"
+    },
+    "rarity": 5,
+    "type": "bow",
+    "costType": "event_5",
+    "releaseDate": null,
+    "icon": "/icons/weapons/15516.webp",
+    "source": "yatta"
+  }
+]

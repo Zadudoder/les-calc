@@ -1,0 +1,18 @@
+# pnpm 10+ reads project settings from this file, not from the "pnpm" field in package.json.
+# The root package is the only workspace member; the list is required for the file to be read.
+packages:
+  - '.'
+
+# Without this allowlist pnpm refuses to run the install scripts of these packages
+# and exits with ERR_PNPM_IGNORED_BUILDS.
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+
+# pnpm по умолчанию ставит пакеты «изолированно»: node_modules/nuxt — это junction
+# (ссылка) на реальную папку внутри node_modules/.pnpm. На Windows-средах с
+# виртуализацией файловой системы (в том числе в песочнице, где шла разработка)
+# Node видит такой junction как обычную папку и не находит вложенные зависимости
+# («Cannot find package "@nuxt/cli"»). hoisted — официально поддерживаемый режим pnpm:
+# node_modules плоский, без ссылок. Lockfile от этого не меняется.
+nodeLinker: hoisted

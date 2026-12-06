@@ -1,0 +1,287 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Дизайн-токены.
+ *
+ * Значения — каналы RGB без запятых: `--color-bg: 251 247 255`. Так Tailwind может
+ * подмешать прозрачность (`bg-bg/80` → `rgb(var(--color-bg) / 0.8)`), а тема
+ * переключается одной сменой переменных на <html>, без `dark:` в каждом классе.
+ *
+ * Канон значений — assets/dev-steps/reference/design.md.
+ * В компонентах используются только классы-токены (bg-surface, text-text-muted, …),
+ * никаких hex.
+ */
+:root {
+  color-scheme: light;
+
+  --color-brand-purple: 94 13 172;
+  --color-brand-purple-dark: 76 10 140;
+  --color-brand-purple-soft: 243 235 255;
+  --color-brand-green: 0 175 100;
+  --color-brand-gold: 255 174 0;
+
+  --color-bg: 251 247 255;
+  --color-surface: 255 255 255;
+  --color-surface-muted: 245 243 247;
+  --color-border: 231 226 238;
+  --color-text: 29 0 56;
+  --color-text-muted: 91 82 102;
+
+  --color-l: 180 83 9;
+  --color-e: 109 40 217;
+  --color-conditions: 4 120 87;
+  --color-danger: 185 28 28;
+
+  /* Текст поверх заливки: белый на насыщенном фиолетовом, но тёмный на светлом (тёмная тема). */
+  --color-on-brand: 255 255 255;
+  --color-on-danger: 255 255 255;
+
+  /* Затемнение под модалками и панелями: остаётся тёмным в обеих темах. */
+  --color-scrim: 15 10 24;
+
+  /* Цвета элементов. Это не «на глаз»: они совпадают с иконками стихий,
+     поэтому фаервол дизайна — только через эти токены (design.md §7.6.2). */
+  --color-el-pyro: 239 121 56;
+  --color-el-hydro: 76 194 241;
+  --color-el-anemo: 116 194 168;
+  --color-el-electro: 175 142 193;
+  --color-el-dendro: 165 200 59;
+  --color-el-cryo: 159 214 227;
+  --color-el-geo: 250 183 46;
+
+  /* Текст поверх затемнённого арта (градиенты карточек): белый в обеих темах. */
+  --color-on-art: 255 255 255;
+
+  --shadow-soft: 0 10px 30px rgb(46 16 101 / 0.08);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --color-brand-purple: 167 139 250;
+  --color-brand-purple-dark: 143 114 238;
+  --color-brand-purple-soft: 42 31 63;
+  --color-brand-green: 52 211 153;
+  --color-brand-gold: 251 191 36;
+
+  --color-bg: 15 10 24;
+  --color-surface: 23 16 33;
+  --color-surface-muted: 33 23 46;
+  --color-border: 51 38 70;
+  --color-text: 247 243 255;
+  --color-text-muted: 180 167 199;
+
+  --color-l: 251 191 36;
+  --color-e: 196 181 253;
+  --color-conditions: 110 231 183;
+  --color-danger: 248 113 113;
+
+  --color-on-brand: 29 0 56;
+  --color-on-danger: 29 0 56;
+
+  --color-scrim: 0 0 0;
+
+  /* Элементы в тёмной теме чуть светлее: на тёмных градиентах иначе глохнут. */
+  --color-el-pyro: 251 146 60;
+  --color-el-hydro: 103 212 249;
+  --color-el-anemo: 134 214 186;
+  --color-el-electro: 196 168 214;
+  --color-el-dendro: 190 224 92;
+  --color-el-cryo: 184 233 244;
+  --color-el-geo: 252 196 79;
+
+  --shadow-soft: 0 10px 30px rgb(0 0 0 / 0.35);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg font-sans text-body text-text antialiased;
+  }
+
+  /* Единый видимый фокус для всей клавиатурной навигации. Не убирать:
+     ни один компонент не должен ставить `outline-none` без своей замены. */
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-brand-purple));
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    @apply bg-brand-purple/20;
+  }
+}
+
+@layer components {
+  /* Горизонтальный контейнер страницы: 1200 px, паддинг 16/24 px. */
+  .container-page {
+    @apply mx-auto w-full max-w-page px-4 lg:px-6;
+  }
+
+  /* Подпись раздела: «О ПРОЕКТЕ», «ССЫЛКИ». */
+  .section-label {
+    @apply text-label uppercase text-text-muted;
+  }
+
+  /* Skip-link: невидим, пока на него не перейдёт фокус с клавиатуры. */
+  .skip-link {
+    @apply sr-only;
+  }
+
+  .skip-link:focus {
+    @apply not-sr-only left-4 top-4 z-[60] rounded-field bg-brand-purple px-4 py-2 text-button text-on-brand;
+    /* `not-sr-only` возвращает position: static. Пишем fixed явно, ниже по правилу,
+       чтобы порядок утилит в собранном CSS не решал, где окажется ссылка. */
+    position: fixed;
+  }
+
+  /* Поле ввода/селект: одна форма на всю страницу калькулятора. */
+  .field {
+    @apply min-h-11 w-full rounded-field border border-border bg-surface-muted px-3 text-small text-text placeholder:text-text-muted;
+  }
+
+  .field:focus {
+    @apply border-brand-purple;
+  }
+
+  /*
+   * Рамки карточек каталога. Градиенты — из design.md §7.6; здесь они, а не в
+   * компонентах, потому что там разрешены только токены Tailwind.
+   */
+  .card-rarity-5 {
+    border-color: #d9a441;
+    background-image: linear-gradient(150deg, #4e3312 0%, #8c5a1e 55%, #d9a441 100%);
+  }
+
+  .card-rarity-4 {
+    border-color: #9b6bc9;
+    background-image: linear-gradient(150deg, #3b2356 0%, #6d3fa0 55%, #9b6bc9 100%);
+  }
+
+  .card-rarity-3 {
+    border-color: #8a94a6;
+    background-image: linear-gradient(150deg, #2f3440 0%, #566071 55%, #8a94a6 100%);
+  }
+
+  /* Тёмная тема: те же градиенты, приглушённые примерно на 20% (§7.6). */
+  .dark .card-rarity-5 {
+    border-color: #ad8334;
+    background-image: linear-gradient(150deg, #3e280e 0%, #704818 55%, #ad8334 100%);
+  }
+
+  .dark .card-rarity-4 {
+    border-color: #7c569f;
+    background-image: linear-gradient(150deg, #2f1c45 0%, #573280 55%, #7c569f 100%);
+  }
+
+  .dark .card-rarity-3 {
+    border-color: #6e7685;
+    background-image: linear-gradient(150deg, #262a33 0%, #454d5a 55%, #6e7685 100%);
+  }
+
+  /* Кремовая плашка с именем: остаётся светлой в обеих темах, текст — тёмный. */
+  .name-plate {
+    background-color: #f7ead3;
+    color: #2a1608;
+  }
+
+  /* Слот отряда: обычный и активный (§3.6.6, design.md §7.6). */
+  .slot-box {
+    @apply relative rounded-inner border border-border bg-surface-muted p-2;
+  }
+
+  .slot-box-active {
+    background-color: #fbe7b2;
+    border-color: #d9a441;
+    box-shadow: 0 0 0 2px #d9a441;
+    /* Локальные токены: подсветка светлая в обеих темах, поэтому текст и поля
+       внутри неё должны остаться тёмными — иначе в тёмной теме будет белое на жёлтом. */
+    --color-text: 42 22 8;
+    --color-text-muted: 91 60 30;
+    --color-surface: 255 246 222;
+    --color-surface-muted: 255 240 205;
+    --color-border: 217 164 65;
+    /* Текст без собственного `text-*` (имена в карточке участника) наследует
+       вычисленный цвет `body`, а не локальную переменную — задаём его явно. */
+    color: rgb(var(--color-text));
+  }
+
+  /* Тёмная тема: светлая жёлтая плашка бьёт по глазам. Та же «активность»,
+     но тёмный янтарный фон с золотой рамкой и светлым текстом. */
+  .dark .slot-box-active {
+    background-color: #33240f;
+    border-color: #d9a441;
+    box-shadow: 0 0 0 2px #d9a441;
+    --color-text: 255 240 214;
+    --color-text-muted: 219 194 156;
+    --color-surface: 74 54 24;
+    --color-surface-muted: 61 44 18;
+    --color-border: 168 127 53;
+  }
+
+  /* Кнопка очистки поля: появляется при наведении и фокусе, на тач-устройствах — всегда.
+     На мобилке 44×44 (минимальная тач-цель, §3.7), на десктопе 32×32 — иначе крестик
+     в слоте отряда съедает портрет. */
+  .clear-btn {
+    @apply inline-flex size-11 items-center justify-center rounded-pill text-text-muted opacity-0 transition-opacity hover:text-danger focus-visible:opacity-100 lg:size-8;
+  }
+
+  .group:hover .clear-btn,
+  .group:focus-within .clear-btn {
+    @apply opacity-100;
+  }
+}
+
+@media (hover: none) {
+  .clear-btn {
+    opacity: 1;
+  }
+}
+
+/*
+ * Переходы для <Transition name="ui-fade"> в BaseModal (§3.10).
+ *
+ * Подложка гаснет (150 мс), сама панель едет: 12 px справа у выезжающей панели,
+ * 8 px снизу у модалки. Едет именно transform, а не top/left — layout не прыгает.
+ * Классы `ui-fade-enter-from` / `ui-fade-leave-to` висят на обёртке, поэтому
+ * transform задаётся потомку через `.ui-panel-*`.
+ */
+.ui-fade-enter-active,
+.ui-fade-leave-active {
+  transition: opacity 150ms ease-out;
+}
+
+.ui-fade-enter-from,
+.ui-fade-leave-to {
+  opacity: 0;
+}
+
+.ui-panel {
+  transition: transform 200ms ease-out;
+}
+
+.ui-fade-enter-from .ui-panel-center,
+.ui-fade-leave-to .ui-panel-center {
+  transform: translateY(8px);
+}
+
+.ui-fade-enter-from .ui-panel-right,
+.ui-fade-leave-to .ui-panel-right {
+  transform: translateX(12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

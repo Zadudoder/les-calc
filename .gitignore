@@ -1,0 +1,35 @@
+# зависимости
+node_modules
+.pnpm-store
+# сборка Nuxt
+.nuxt
+.output
+.data
+dist
+.nitro
+.cache
+
+# локальные временные файлы
+.tmp
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# окружение
+.env
+.env.*
+!.env.example
+
+# служебные файлы песочницы DSH (ACL-бэкапы и отчёты)
+.acl-recovery/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# сырьё данных и разраб моменты
+data/raw/icons/
+assets/mockup
+assets/dev-steps
+.acl-recovery
+AGENTS.md
