@@ -92,7 +92,10 @@ export default defineNuxtConfig({
   },
 
   nitro: {
-    preset: 'node-server',
+    preset: 'cloudflare_pages',
+    prerender: {
+      routes: ['/', '/rules', '/calc', '/en', '/en/rules', '/en/calc'],
+    },
   },
 
   typescript: {
