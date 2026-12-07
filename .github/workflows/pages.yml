@@ -33,6 +33,9 @@ jobs:
           node-version: 24
           cache: pnpm
 
+      # Блок allowBuilds (esbuild) живёт в pnpm-workspace.yaml. pnpm 11 выбросил
+      # onlyBuiltDependencies и при strictDepBuilds падает с ERR_PNPM_IGNORED_BUILDS,
+      # если allowBuilds пропадёт: install красный → деплой не запускается (2026-12-07).
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 

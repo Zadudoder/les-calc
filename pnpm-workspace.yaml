@@ -1,13 +1,29 @@
-# pnpm 10+ reads project settings from this file, not from the "pnpm" field in package.json.
-# The root package is the only workspace member; the list is required for the file to be read.
+# pnpm 10+ читает настройки проекта из этого файла, а не из поля "pnpm" в package.json.
+# Корень репозитория — единственный член workspace; список нужен, чтобы файл читался.
 packages:
   - '.'
 
-# Without this allowlist pnpm refuses to run the install scripts of these packages
-# and exits with ERR_PNPM_IGNORED_BUILDS.
+# === Build-скрипты зависимостей ===
+# pnpm 11 (у нас 11.28.5, см. "packageManager") удалил onlyBuiltDependencies: работать
+# может только allowBuilds, и он обязателен. Если блок пропадёт, install падает с
+#   [ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: esbuild@0.28.2
+# и деплой на GitHub Pages не запускается (именно так упал коммит 8a465f3, где блок
+# случайно вычистили из файла). Проверено на pnpm 11.28.5: без блока — ошибка,
+# с блоком — скрипт esbuild запускается.
+# esbuild собирает свой postinstall (проверяет и достаёт платформенный бинарник) —
+# без него vite/nuxt падают на сборке. Значение — булево, не строка.
+allowBuilds:
+  esbuild: true
+
+# То же для pnpm 10.0–10.30: pnpm 11 этот ключ игнорирует, но 10-й без него молча
+# пропустит сборку esbuild. Держим оба ключа, пока в проекте возможны оба pnpm.
 onlyBuiltDependencies:
   - esbuild
   - sharp
+
+# «Пропустили скрипт сборки» = ошибка install (в pnpm 11 включено по умолчанию).
+# Пишем явно, чтобы это не зависело от версии pnpm.
+strictDepBuilds: true
 
 # pnpm по умолчанию ставит пакеты «изолированно»: node_modules/nuxt — это junction
 # (ссылка) на реальную папку внутри node_modules/.pnpm. На Windows-средах с
