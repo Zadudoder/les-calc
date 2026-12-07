@@ -1,9 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  Шесть адресов: RU и EN для /, /rules, /calc.
-  lastmod — дата последнего изменения содержимого, а не сборки: обновляйте руками
-  вместе с правкой текстов страниц (шаг 2) или данных (шаг 3).
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://les.zadudoder.ru/</loc>
